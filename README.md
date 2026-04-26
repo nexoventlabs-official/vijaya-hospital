@@ -1,46 +1,137 @@
-# Getting Started with Create React App
+# Vijaya Hospital Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional, fully-responsive React website for Vijaya Hospital with comprehensive pages designed for Meta Business verification compliance.
+
+## Features
+
+- **Modern React Application** built with TypeScript
+- **Responsive Design** that works on all devices
+- **Complete Navigation** with Header and Footer components
+- **Multiple Pages:**
+  - Home - Landing page with hospital overview
+  - About - Hospital mission, vision, and values
+  - Services - Comprehensive list of medical services
+  - Doctors - Team of medical professionals
+  - Contact - Contact form and information
+  - Terms and Conditions - Comprehensive legal terms (Meta compliant)
+  - Privacy Policy - Detailed privacy policy (Meta compliant)
+
+## Meta Business Verification Compliance
+
+The Terms and Conditions and Privacy Policy pages are specifically designed to meet Meta Business verification requirements, including:
+
+- Clear data collection and usage policies
+- User rights and responsibilities
+- Service terms and limitations
+- Contact information and dispute resolution
+- GDPR and privacy law compliance considerations
+- Comprehensive medical information handling policies
+
+## Installation
+
+1. Navigate to the project directory:
+```bash
+cd vijaya-hospital
+```
+
+2. Install dependencies (already done):
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm start
+```
+
+The application will open at [http://localhost:3000](http://localhost:3000)
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` - Runs the app in development mode
+- `npm run build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm run eject` - Ejects from Create React App (one-way operation)
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```
+vijaya-hospital/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Header.css
+│   │   ├── Footer.tsx
+│   │   └── Footer.css
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   ├── Home.css
+│   │   ├── About.tsx
+│   │   ├── About.css
+│   │   ├── Services.tsx
+│   │   ├── Services.css
+│   │   ├── Doctors.tsx
+│   │   ├── Doctors.css
+│   │   ├── Contact.tsx
+│   │   ├── Contact.css
+│   │   ├── TermsAndConditions.tsx
+│   │   ├── PrivacyPolicy.tsx
+│   │   └── Legal.css
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.tsx
+│   └── index.css
+└── package.json
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Customization
 
-### `npm test`
+### Update Hospital Information
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Contact Details**: Edit `src/components/Footer.tsx` and `src/pages/Contact.tsx`
+2. **Hospital Name**: Update in `src/components/Header.tsx`
+3. **Services**: Modify the services array in `src/pages/Services.tsx`
+4. **Doctors**: Update the doctors array in `src/pages/Doctors.tsx`
+5. **Legal Pages**: Customize `src/pages/TermsAndConditions.tsx` and `src/pages/PrivacyPolicy.tsx` with your specific legal requirements
 
-### `npm run build`
+### Styling
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Global styles: `src/App.css` and `src/index.css`
+- Component-specific styles: Individual CSS files in components and pages folders
+- Color scheme: Primary color `#2c5f8d`, Secondary color `#4a9fd8`
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Deployment
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Build for Production
 
-### `npm run eject`
+```bash
+npm run build
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+This creates an optimized production build in the `build` folder.
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Deployment Options
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- **Netlify**: Drag and drop the `build` folder
+- **Vercel**: Connect your GitHub repository
+- **GitHub Pages**: Use `gh-pages` package
+- **Traditional Hosting**: Upload `build` folder contents to your web server
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Browser Support
 
-## Learn More
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## License
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+© 2026 Vijaya Hospital. All rights reserved.
+
+## Support
+
+For questions or support, contact:
+- Email: info@vijayahospital.com
+- Phone: +91 123 456 7890
